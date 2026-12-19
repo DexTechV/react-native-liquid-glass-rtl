@@ -1,0 +1,58 @@
+{
+  "name": "react-native-liquid-glass-rtl",
+  "version": "1.0.0",
+  "description": "Cross-platform Liquid Glass & Frosted Glass surfaces for React Native, Expo & Web with built-in RTL-safe layout primitives and accessibility fallbacks.",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "react-native",
+    "expo",
+    "liquid-glass",
+    "frosted-glass",
+    "glassmorphism",
+    "rtl",
+    "arabic",
+    "hebrew",
+    "i18n",
+    "ios-26",
+    "accessibility",
+    "typescript"
+  ],
+  "author": "DexTechV",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/DexTechV/react-native-liquid-glass-rtl.git"
+  },
+  "bugs": {
+    "url": "https://github.com/DexTechV/react-native-liquid-glass-rtl/issues"
+  },
+  "homepage": "https://github.com/DexTechV/react-native-liquid-glass-rtl#readme",
+  "peerDependencies": {
+    "react": ">=18.0.0",
+    "react-native": ">=0.74.0"
+  },
+  "peerDependenciesMeta": {
+    "expo-blur": {
+      "optional": true
+    },
+    "expo-glass-effect": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "typescript": "^5.7.0"
+  }
+}

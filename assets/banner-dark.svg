@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="260" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0A0A0B" />
+      <stop offset="100%" stop-color="#141416" />
+    </linearGradient>
+    <radialGradient id="sheen" cx="82%" cy="28%" r="52%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#0A0A0B" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <style>
+    .k { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; fill: #71717A; letter-spacing: 2px; }
+    .t { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif; font-size: 46px; font-weight: 700; fill: #F4F4F5; letter-spacing: -1.4px; }
+    .s { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif; font-size: 18px; fill: #A1A1AA; }
+    .p { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11.5px; fill: #D4D4D8; }
+  </style>
+
+  <rect x="0.75" y="0.75" width="1198.5" height="258.5" rx="16" fill="url(#bg)" stroke="#27272A" stroke-width="1.5" />
+  <rect x="1" y="1" width="1198" height="258" rx="15" fill="url(#sheen)" />
+
+  <!-- Overlapping glass pane motif -->
+  <g transform="translate(880, 48)">
+    <rect x="52" y="0" width="184" height="128" rx="22" fill="#27272A" fill-opacity="0.45" stroke="#52525B" stroke-width="1.2" />
+    <rect x="0" y="34" width="196" height="130" rx="22" fill="#FFFFFF" fill-opacity="0.06" stroke="#A1A1AA" stroke-opacity="0.5" stroke-width="1.4" />
+    <line x1="28" y1="74" x2="112" y2="74" stroke="#E4E4E7" stroke-opacity="0.75" stroke-width="3" stroke-linecap="round" />
+    <line x1="28" y1="96" x2="152" y2="96" stroke="#A1A1AA" stroke-opacity="0.45" stroke-width="2.5" stroke-linecap="round" />
+    <line x1="28" y1="116" x2="128" y2="116" stroke="#A1A1AA" stroke-opacity="0.30" stroke-width="2.5" stroke-linecap="round" />
+  </g>
+
+  <text x="64" y="72" class="k">EXPO  /  REACT NATIVE  /  WEB</text>
+  <text x="62" y="128" class="t">react-native-liquid-glass-rtl</text>
+  <text x="64" y="166" class="s">Cross-platform Liquid &amp; Frosted Glass surfaces with zero-bug RTL layout helpers.</text>
+
+  <g transform="translate(64, 192)">
+    <rect x="0" y="0" width="114" height="26" rx="6" fill="#18181B" stroke="#27272A" />
+    <text x="57" y="17" text-anchor="middle" class="p">iOS 26 Native</text>
+    <rect x="124" y="0" width="102" height="26" rx="6" fill="#18181B" stroke="#27272A" />
+    <text x="175" y="17" text-anchor="middle" class="p">Android Blur</text>
+    <rect x="236" y="0" width="84" height="26" rx="6" fill="#18181B" stroke="#27272A" />
+    <text x="278" y="17" text-anchor="middle" class="p">Web CSS</text>
+    <rect x="330" y="0" width="96" height="26" rx="6" fill="#18181B" stroke="#27272A" />
+    <text x="378" y="17" text-anchor="middle" class="p">RTL Safe</text>
+  </g>
+</svg>
