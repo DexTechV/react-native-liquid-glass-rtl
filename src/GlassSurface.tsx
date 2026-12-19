@@ -1,10 +1,9 @@
-import React, { useEffect, useState } from 'react';
+import React, { useEffect, useState, type ComponentType } from 'react';
 import {
   AccessibilityInfo,
   Platform,
   StyleSheet,
   View,
-  type ComponentType,
   type StyleProp,
   type ViewStyle,
 } from 'react-native';
