@@ -39,8 +39,10 @@ Building polished glassmorphism in bilingual (Arabic / Hebrew / Persian + Englis
 
 ## Install
 
+Install directly from GitHub *(npm package release coming soon)*:
+
 ```bash
-npm install react-native-liquid-glass-rtl
+npm install github:DexTechV/react-native-liquid-glass-rtl
 ```
 
 Optional native blur/glass peer dependencies (Expo):
