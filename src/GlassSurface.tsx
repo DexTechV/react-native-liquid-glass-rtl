@@ -13,24 +13,28 @@ import type { GlassSurfaceProps } from './types';
 
 // Optional native module bindings so the package remains zero-crash whether or not
 // `expo-glass-effect` or `expo-blur` are installed in the consumer's app.
+declare const require: ((id: string) => any) | undefined;
+
 let NativeGlassView: ComponentType<any> | null = null;
 let nativeIsLiquidGlassAvailable: (() => boolean) | null = null;
 let NativeBlurView: ComponentType<any> | null = null;
 
 try {
-  // eslint-disable-next-line @typescript-eslint/no-require-imports
-  const mod = require('expo-glass-effect');
-  NativeGlassView = mod.GlassView ?? null;
-  nativeIsLiquidGlassAvailable =
-    typeof mod.isLiquidGlassAvailable === 'function' ? mod.isLiquidGlassAvailable : null;
+  if (typeof require === 'function') {
+    const mod = require('expo-glass-effect');
+    NativeGlassView = mod.GlassView ?? null;
+    nativeIsLiquidGlassAvailable =
+      typeof mod.isLiquidGlassAvailable === 'function' ? mod.isLiquidGlassAvailable : null;
+  }
 } catch {
   // Optional peer dependency not installed.
 }
 
 try {
-  // eslint-disable-next-line @typescript-eslint/no-require-imports
-  const mod = require('expo-blur');
-  NativeBlurView = mod.BlurView ?? null;
+  if (typeof require === 'function') {
+    const mod = require('expo-blur');
+    NativeBlurView = mod.BlurView ?? null;
+  }
 } catch {
   // Optional peer dependency not installed.
 }
@@ -62,7 +66,7 @@ export function GlassSurface({
     if (Platform.OS === 'web') return;
     let active = true;
     AccessibilityInfo.isReduceTransparencyEnabled?.()
-      .then((enabled) => {
+      .then((enabled: boolean) => {
         if (active) setReduceTransparency(!!enabled);
       })
       .catch(() => {});
